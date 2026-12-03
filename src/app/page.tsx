@@ -269,7 +269,7 @@ export default function Home() {
                 <span className="flex flex-wrap items-center gap-1">
                   <span>currently</span>{" "}
                   <span className="font-semibold text-green-600 dark:text-green-400">
-                    Founding Engineer @ Zeise
+                    Product Engineer @ Stealth
                   </span>
                 </span>
               </div>
@@ -644,6 +644,20 @@ export default function Home() {
 }
 
 const projects = [
+  {
+    title: "RAMen",
+    description:
+      "A fast in-memory data store like Redis, but built for AI: drop-in Redis protocol, native vector search, semantic caching, and a built-in MCP server for agents. Ships as a single Go binary.",
+    github: "https://github.com/Rohit-Dnath/RAMen",
+    technologies: ["Go", "Redis Protocol", "Vector Search", "MCP"],
+  },
+  {
+    title: "small-kube",
+    description:
+      "Small Kubernetes for Node.js: orchestrate processes as pods, deployments, and services without Docker.",
+    github: "https://github.com/Rohit-Dnath/small-kube",
+    technologies: ["TypeScript", "Node.js", "Express.js"],
+  },
   {
     title: "lolurl.site",
     description:
